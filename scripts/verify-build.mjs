@@ -1,7 +1,7 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 
 const dist = new URL('../dist/', import.meta.url);
-const required = ['index.html', 'style.css', 'app.js'];
+const required = ['index.html', 'style.css', 'app.js', 'bao-play.html'];
 for (const file of required) {
   if (!existsSync(new URL(file, dist))) throw new Error(`缺少 dist/${file}`);
 }
